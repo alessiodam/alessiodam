@@ -10,12 +10,12 @@ Backend developer and BSc Engineering student at KU Leuven, Belgium. I mostly wr
 
 | | |
 | --- | --- |
+| [python-st3215](https://github.com/alessiodam/python-st3215) | Python library for the ST3215 servo |
 | [lwhttp](https://github.com/alessiodam/lwhttp) | HTTP/1.1 and HTTPS client library for the TI-84 Plus CE, built on lwIP-CE |
 | [lwIP-CE-WiFi-bridge](https://github.com/alessiodam/lwIP-CE-WiFi-bridge) | Wi-Fi bridge firmware and hardware for lwIP-CE on the TI-84 Plus CE |
+| [CEUI](https://github.com/alessiodam/CEUI) | Immediate-mode UI toolkit for TI-84 Plus CE C programs |
 | [cemu-net-action](https://github.com/alessiodam/cemu-net-action) | Run networked TI-84 Plus CE tests in GitHub Actions with CEmu's emulated USB Ethernet adapter |
 | [toolchain_libify](https://github.com/alessiodam/toolchain_libify) | Build LibLoad libraries for the TI-84 Plus CE out of C sources |
-| [python-st3215](https://github.com/alessiodam/python-st3215) | Python library for the ST3215 servo |
-| [CCStudio](https://github.com/alessiodam/CCStudio) | Open any CC: Tweaked computer in a full VS Code editor in your browser (NeoForge mod) |
 | [frost](https://github.com/alessiodam/frost) | Freeze-frame screenshots for sway |
 
 ## Stats
