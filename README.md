@@ -1,6 +1,6 @@
 # Alessio D'Ambrosio
 
-Backend developer and BSc Engineering student at KU Leuven, Belgium. I mostly write Go, C, C++ and Rust, and a lot of my free time goes into getting networking onto the TI-84 Plus CE.
+Backend developer and Engineering student at KU Leuven, Belgium. I mostly write Go, C, C++ and Rust, and a lot of my free time goes into getting networking onto the TI-84 Plus CE.
 
 [Website](https://www.alessiodam.dev/) · [Email](mailto:alessio@alessiodam.dev)
 
