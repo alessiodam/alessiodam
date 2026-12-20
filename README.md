@@ -10,7 +10,7 @@ Backend developer and Engineering student at KU Leuven, Belgium. I mostly write 
 
 | | |
 | --- | --- |
-| [Kith](https://github.com/KithApp/kith) | A cross-platform Matrix client written in Rust. |
+| [Kova](https://github.com/KovaChat/Kova) | A cross-platform Matrix client written in Rust. |
 | [python-st3215](https://github.com/alessiodam/python-st3215) | Python library for the ST3215 servo |
 | [lwIP-CE-WiFi-bridge](https://github.com/alessiodam/lwIP-CE-WiFi-bridge) | Wi-Fi bridge firmware and hardware for lwIP-CE on the TI-84 Plus CE |
 | [lwhttp](https://github.com/alessiodam/lwhttp) | HTTP/1.1 and HTTPS client library for the TI-84 Plus CE, built on lwIP-CE |
